@@ -1466,7 +1466,7 @@ PRODUCT_PACKAGES += \
     android.hardware.nfc-service-tms \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint@3.0-service.trustonic \
-    android.hardware.thermal-service.mediatek \
+    android.hardware.thermal-service.mediatek-stock \
     camerahalserver \
     mtkfusionrild \
     tetheroffloadservice \

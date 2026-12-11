@@ -1,4 +1,4 @@
-service vendor.thermal-mediatek /vendor/bin/hw/android.hardware.thermal-service.mediatek
+service vendor.thermal-mediatek /vendor/bin/hw/android.hardware.thermal-service.mediatek-stock
     socket thermal_hal_socket stream 660 root system
     class hal
     user system

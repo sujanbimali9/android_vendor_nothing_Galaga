@@ -26092,12 +26092,12 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.thermal-service.mediatek",
+    name: "android.hardware.thermal-service.mediatek-stock",
     owner: "nothing",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.thermal-service.mediatek",
+                "proprietary/vendor/bin/hw/android.hardware.thermal-service.mediatek-stock",
             ],
             shared_libs: [
                 "libbase",
