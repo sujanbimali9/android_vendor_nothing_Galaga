@@ -617,7 +617,6 @@ PRODUCT_PACKAGES += \
     APUWareApusysAidlServer \
     APUWareUtilsAidlServer \
     android.frameworks.displayservice@1.0 \
-    android.hardware.bluetooth.audio-impl-mediatek \
     arm.graphics-V4-ndk \
     arm.mali.platform-V2-ndk \
     com.nothing.node.b2j \
@@ -673,8 +672,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-impl-mediatek \
     android.hardware.graphics.allocator-V2-mediatek \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
-    android.hardware.soundtrigger3-impl \
-    audio.bluetooth.mediatek \
     audio.primary.mediatek \
     fingerprint.default \
     gps.default \
@@ -685,7 +682,6 @@ PRODUCT_PACKAGES += \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
     thermal_hal \
-    vendor.mediatek.hardware.audio-impl \
     vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
@@ -775,7 +771,7 @@ PRODUCT_PACKAGES += \
     libaiseg_sun \
     libaiselector \
     libalgo.aosp.log \
-    libalsautils-mtk \
+    libalsautils-stock \
     libanc_dc_base \
     libanc_fullhdr \
     libanc_fullhdr_impl \
@@ -821,7 +817,6 @@ PRODUCT_PACKAGES += \
     libarm_gralloc_properties_sysprop \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
-    libaudio_aidl_conversion_common_ndk-mtk \
     libaudio_param_parser-vnd \
     libaudiocompensationfilter_vendor \
     libaudiocompensationfilterc \
@@ -836,9 +831,6 @@ PRODUCT_PACKAGES += \
     libaurisysdemo \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
-    libbluetooth_audio_session-v34 \
-    libbluetooth_audio_session_aidl-v34 \
-    libbluetooth_audio_session_aidl_mtk \
     libbluetooth_mtk \
     libbluetooth_mtk_pure \
     libbt-vendor \
@@ -1441,7 +1433,6 @@ PRODUCT_PACKAGES += \
     android.hardware.security.secureclock-service.trustonic.xml \
     android.hardware.security.sharedsecret-service.trustonic.xml \
     android.hardware.tetheroffload-V1-service.xml \
-    bluetooth_audio_prebuilt.xml \
     gnss-mtk-default.xml \
     gnss-mtk.xml \
     manifest_allocator.xml \
