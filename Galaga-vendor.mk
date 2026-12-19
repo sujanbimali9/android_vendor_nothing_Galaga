@@ -1386,7 +1386,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq_aidl-V2-ndk \
     vendor.mediatek.hardware.pq_aidl-V4-ndk \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
-    vendor.mediatek.hardware.videotelephony-V1-ndk-vendor \
+    vendor.mediatek.hardware.videotelephony-V1-ndk_vendor \
     vendor.noth.hardware.camera-V1-ndk \
     vendor.noth.hardware.camera-service-impl \
     vendor.noth.hardware.charge-V1-ndk \

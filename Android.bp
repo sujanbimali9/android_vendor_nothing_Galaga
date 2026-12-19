@@ -24380,7 +24380,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.videotelephony-V1-ndk-vendor",
+    name: "vendor.mediatek.hardware.videotelephony-V1-ndk_vendor",
     stem: "vendor.mediatek.hardware.videotelephony-V1-ndk",
     owner: "nothing",
     strip: {
