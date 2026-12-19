@@ -24986,6 +24986,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsink-mtk.so",
             ],
             shared_libs: [
+                "libstagefright_surface_utils",
                 "libaudioclient_shim",
                 "libbinder",
                 "libcutils",
